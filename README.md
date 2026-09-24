@@ -1,97 +1,90 @@
-# 🌩️ CloudTech Analytics Portfolio
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"/>
+  <img src="assets/header-light.svg" alt="CloudTech Analytics. Data, software, AI and training. Home of The Counsel and The Manifest." width="100%"/>
+</picture>
 
-Welcome to the **CloudTech Analytics** GitHub portfolio — a showcase of our work in **data analytics, data science, machine learning, and real-world business dashboards**.
+<p align="center">
+  <a href="https://cloudtech-analytics.vercel.app"><img src="https://img.shields.io/badge/Website-B38A3E?style=for-the-badge" alt="Website" height="30"/></a>
+  <a href="https://wa.me/2349115591877"><img src="https://img.shields.io/badge/WhatsApp-B38A3E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" height="30"/></a>
+  <a href="mailto:cloudtechanalytics.consultant@gmail.com"><img src="https://img.shields.io/badge/Email-B38A3E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="30"/></a>
+  <a href="https://www.linkedin.com/company/108231854/"><img src="https://img.shields.io/badge/LinkedIn-B38A3E?style=for-the-badge" alt="LinkedIn" height="30"/></a>
+</p>
 
----
+<br/>
 
-## 🧠 About CloudTech Analytics
+**CloudTech Analytics** builds technology around real business problems. We combine data, software and AI to help organizations understand their operations, automate work and make better decisions, and we train the people who work with data.
 
-We are a **data analytics and AI education studio** focused on practical, project-based learning. Our mission is to make data skills *usable* — not just theoretical.
+We started with data and analytics. Today we are a technology company, product studio, training provider and consulting partner, based in Lagos, Nigeria.
 
-At CloudTech, we:
+<br/>
 
-* Build **training programs** in data analytics, visualization, and AI.
-* Develop **real-world data projects** for learners and clients.
-* Partner with companies to **upskill teams** and provide **data consulting**.
-* Run **internships** that connect aspiring analysts with real project experience.
+## Our products
 
-> 🎯 *From SQL to dashboard deployment — we help you build analytics that deliver insights.*
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/tile-counsel.svg" width="44" height="44" alt=""/>
+<h3>The Counsel</h3>
+<p><sub>LEGAL PRACTICE MANAGEMENT</sub></p>
+<p>Matters, clients, documents, hearings, tasks and billing for law firms, in one workspace.</p>
+<p><a href="https://thecounsels.org">Visit The Counsel →</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/tile-manifest.svg" width="44" height="44" alt=""/>
+<h3>The Manifest</h3>
+<p><sub>FREIGHT AND LOGISTICS OPERATIONS</sub></p>
+<p>From quotation and booking through customs and delivery to billing, for freight forwarders.</p>
+<p><a href="https://the-manifest-test.vercel.app">Visit The Manifest →</a></p>
+</td>
+</tr>
+</table>
 
----
+<sub>More products are in development. See them all at <a href="https://cloudtech-analytics.vercel.app/products">cloudtech-analytics.vercel.app/products</a>.</sub>
 
-## 🚀 Featured Projects
+<br/><br/>
 
-Here are some of the projects you’ll find in this portfolio:
+## What we do
 
-| Project                       | Description                                       | Stack                            |
-| ----------------------------- | ------------------------------------------------- | -------------------------------- |
-| **Customer Churn Analysis**   | SQL + Python ETL pipeline for churn prediction    | PostgreSQL, Pandas, Scikit-learn |
-| **Executive Sales Dashboard** | Interactive Power BI dashboard for SaaS KPIs      | Power BI, DAX, Excel             |
-| **NLP Review Insights**       | Text analytics pipeline for product feedback      | Python, NLTK, Hugging Face       |
-| **Data Intern Challenge**     | Hands-on data cleaning and visualization exercise | Excel, Python, Tableau           |
-| **AI No-Code Series**         | Automation and AI workflow demos                  | Make (Integromat), GPT, Zapier   |
+| Service | What it covers |
+| :-- | :-- |
+| [**Data & Analytics**](https://cloudtech-analytics.vercel.app/services#data-analytics) | Turn operational data into dashboards, insights and decisions. |
+| [**Software Engineering**](https://cloudtech-analytics.vercel.app/services#software-engineering) | Business applications built around the way your organization actually works. |
+| [**AI & Automation**](https://cloudtech-analytics.vercel.app/services#ai-automation) | Practical AI and automation for repetitive, document-heavy and decision-heavy work. |
 
----
+<br/>
 
-## 🧩 Technologies We Use
+## Training
 
-**Languages & Tools**
+Live courses in small batches, each ending in a capstone project, with certification and job assistance. **250 professionals trained** across 3 cohorts.
 
-* Python (Pandas, NumPy, Scikit-learn, Streamlit)
-* SQL (PostgreSQL, MySQL)
-* Power BI / Looker Studio / Tableau
-* Git, GitHub Actions, and CI/CD
-* APIs, Web Scraping, and Cloud Integrations (AWS, GCP)
+| Course | What you learn | Duration | Fee |
+| :-- | :-- | :-- | --: |
+| [**Data Analytics**](https://cloudtech-analytics.vercel.app/training/data-analytics) | Excel, SQL, Power BI and Tableau | 3 months | ₦250,000 |
+| [**Data Science**](https://cloudtech-analytics.vercel.app/training/data-science) | Python, statistics and machine learning | 4 months | ₦350,000 |
+| [**Artificial Intelligence**](https://cloudtech-analytics.vercel.app/training/artificial-intelligence) | Deep learning, NLP and computer vision | 6 months | ₦450,000 |
+| [**Business Analytics**](https://cloudtech-analytics.vercel.app/training/business-analytics) | Finance, marketing and operations analytics | 3 months | ₦250,000 |
 
----
+<p><a href="https://cloudtech-analytics.vercel.app/training">All courses and curricula →</a> &nbsp;·&nbsp; <a href="https://wa.me/2349115591877?text=Hello%20CloudTech%2C%20I'd%20like%20to%20know%20more%20about%20your%20training%20courses.">Ask about the next batch on WhatsApp →</a></p>
 
-## 🏫 Learning Tracks
+<sub>Training partners: Analytic Partners, IBM and Google.</sub>
 
-Our curriculum and open projects are designed for both beginners and professionals:
+<br/><br/>
 
-* **Data Analytics with SQL & Excel**
-* **Python for Data Science**
-* **Dashboard Design & Storytelling**
-* **Machine Learning Foundations**
-* **Intern Projects & Team Challenges**
+## Work with us
 
-👉 Each project in this repo links to a specific course, tutorial, or case study.
+Whether it's a reporting problem, a workflow that has outgrown spreadsheets, team training or a partnership, tell us what you're trying to improve. We'll start with the problem.
 
----
+| Channel | Details |
+| :-- | :-- |
+| **Email** | [cloudtechanalytics.consultant@gmail.com](mailto:cloudtechanalytics.consultant@gmail.com) |
+| **Phone and WhatsApp** | [+234 911 559 1877](https://wa.me/2349115591877) |
+| **Website** | [cloudtech-analytics.vercel.app](https://cloudtech-analytics.vercel.app) |
+| **Partnerships** | [cloudtech-analytics.vercel.app/partner](https://cloudtech-analytics.vercel.app/partner) |
 
-## 🤝 Partnerships
+<br/>
 
-We collaborate with organizations, startups, and academic institutions to deliver impactful analytics projects and capstone mentorships.
-
-If you’re interested in a partnership, visit our [Partnership Page](https://cloudtech-analytics.github.io/partner.html) or email us below.
-
----
-
-## 📬 Contact Us
-
-📧 **[hi@cloudtechanalytics.com](mailto:hi@cloudtechanalytics.com)**
-🌐 [Website](https://cloudtech-analytics.github.io)
-💼 [LinkedIn](https://linkedin.com/company/cloudtechanalytics)
-🐙 [GitHub](https://github.com/cloudtech-analytics)
-
----
-
-## 🪴 Contributing
-
-We welcome contributions — whether it’s improving documentation, sharing new datasets, or enhancing projects.
-
-1. Fork the repo
-2. Create your feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add something cool'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request 🎉
-
----
-
-## ⚡ License
-
-This repository and its contents are licensed under the **MIT License** — feel free to learn, remix, and build on top of it.
-
----
-
-> **CloudTech Analytics** — Practical Data Skills for the Future.
+<p align="center">
+  <img src="assets/tile-cloudtech.svg" width="28" height="28" alt=""/>
+  <br/>
+  <sub>CloudTech Analytics · Lagos, Nigeria</sub>
+</p>
